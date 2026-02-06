@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TikTok UI Clone</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #000; color: #fff; height: 100vh; overflow: hidden; }
+
+    .app {
+      position: relative;
+      height: 100vh;
+      width: 100%;
+    }
+
+    /* Video area */
+    .video {
+      height: 100vh;
+      width: 100%;
+      background: linear-gradient(180deg, #111, #333);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    /* Right icons */
+    .right-icons {
+      position: absolute;
+      right: 12px;
+      bottom: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      font-size: 14px;
+    }
+
+    .icon {
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .icon img {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      margin-bottom: 4px;
+    }
+
+    /* Bottom info */
+    .info {
+      position: absolute;
+      bottom: 70px;
+      left: 12px;
+      max-width: 70%;
+    }
+
+    .username { font-weight: bold; margin-bottom: 6px; }
+    .caption { font-size: 14px; }
+
+    /* Bottom navigation */
+    .nav {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 60px;
+      background: #000;
+      border-top: 1px solid #222;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      font-size: 12px;
+    }
+
+    .nav div { text-align: center; color: #aaa; }
+    .nav .active { color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="app">
+
+    <div class="video">TikTok Video</div>
+
+    <div class="right-icons">
+      <div class="icon">
+        <img src="https://via.placeholder.com/38" alt="profile" />
+        You
+      </div>
+      <div class="icon">❤️<br>1.2K</div>
+      <div class="icon">💬<br>320</div>
+      <div class="icon">↗️<br>Share</div>
+    </div>
+
+    <div class="info">
+      <div class="username">@username</div>
+      <div class="caption">This is a TikTok style caption #foryou</div>
+    </div>
+
+    <div class="nav">
+      <div class="active">Home</div>
+      <div>Discover</div>
+      <div>+</div>
+      <div>Inbox</div>
+      <div>Profile</div>
+    </div>
+
+  </div>
+</body>
+</html>
